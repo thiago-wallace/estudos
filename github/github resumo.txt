@@ -55,6 +55,21 @@ git config --global user.email "usuario@gmail.com"
 # visualizar configurações de usuário e email
 git config --list
 
+# configurar usuário local para um repositório
+git config user.name "usuario"
+
+# configurar email local para um repositório
+git config user.email "usuario@gmail.com"
+
+# configurar globalmente para o login no Git (credential-manager) ser individual pelo usuário/email do repositório
+git config --global credential.useHttpPath true
+
+# configurar localmente para o login no Git (credential-manager) ser individual pelo usuário/email do repositório
+git config credential.useHttpPath true
+
+# desconfigurar (deixar indefinido) globalmente a configuração de login no Git (credential-manager)
+git config --global --unset credential.useHttpPath
+
 # iniciar Git no diretório do projeto
 git init
 
